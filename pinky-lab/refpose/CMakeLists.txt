@@ -1,0 +1,12 @@
+# PINKY_WIP 02L1: the read-only reference pose reader, a separate small target (never the lab DLL or the probe).
+cmake_minimum_required(VERSION 3.20)
+project(pinky_refpose CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(refpose refpose.cpp)
+add_executable(refpose_test refpose_test.cpp)
+foreach(t refpose refpose_test)
+    target_include_directories(${t} PRIVATE "${SDK}")
+    target_compile_options(${t} PRIVATE /utf-8 /W4)
+endforeach()
+target_link_libraries(refpose PRIVATE "${SDK}/openvr_api.lib")

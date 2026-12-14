@@ -1,0 +1,50 @@
+# PINKY_WIP: expected layout of shared/pinky_assist_shared.hpp and gui/PinkyAssistShared.cs.
+# Both tests/pinky_assist_tests.cpp and tests/gui_layout_tests check every line.
+# <struct> <field> <offset>   or   <struct> @size <bytes>
+# Field names are the C++ names; the C# fields are the same names starting with a capital letter.
+PoseData @size 32
+PoseData pos 0
+PoseData quat 16
+MotionRangeCalib @size 644
+MotionRangeCalib valid 0
+MotionRangeCalib pinkyOpen 4
+MotionRangeCalib pinkyUserMax 132
+MotionRangeCalib pinkyFullFist 260
+MotionRangeCalib ringOpen 388
+MotionRangeCalib ringFullFist 516
+HandPinkyAssistConfig @size 1352
+HandPinkyAssistConfig enabled 0
+HandPinkyAssistConfig lowDeadzone 4
+HandPinkyAssistConfig highDeadzone 8
+HandPinkyAssistConfig curveGamma 12
+HandPinkyAssistConfig hysteresisEnabled 16
+HandPinkyAssistConfig hystEnterThreshold 20
+HandPinkyAssistConfig hystExitThreshold 24
+HandPinkyAssistConfig couplingEnabled 28
+HandPinkyAssistConfig couplingGain 32
+HandPinkyAssistConfig couplingLagCutoffHz 36
+HandPinkyAssistConfig couplingMode 40
+HandPinkyAssistConfig couplingPinkyWeight 44
+HandPinkyAssistConfig auxMode 48
+HandPinkyAssistConfig reconstructMode 52
+HandPinkyAssistConfig reserved 56
+HandPinkyAssistConfig calib 64
+PinkyAssistConfigShm @size 2720
+PinkyAssistConfigShm seqLock 0
+PinkyAssistConfigShm version 4
+PinkyAssistConfigShm guiHeartbeat 8
+PinkyAssistConfigShm reserved0 12
+PinkyAssistConfigShm left 16
+PinkyAssistConfigShm right 1368
+StreamTelemetry @size 276
+StreamTelemetry updateCounter 0
+StreamTelemetry tPinkyRaw 4
+StreamTelemetry tPinkyOut 8
+StreamTelemetry tRingRaw 12
+StreamTelemetry hystLocked 16
+StreamTelemetry pinkyRaw 20
+StreamTelemetry ringRaw 148
+PinkyTelemetryShm @size 1112
+PinkyTelemetryShm seqLock 0
+PinkyTelemetryShm version 4
+PinkyTelemetryShm streams 8

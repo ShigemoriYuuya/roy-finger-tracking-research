@@ -1,0 +1,14 @@
+{
+  "action_sets": [{"name": "/actions/lab", "usage": "single"}],
+  "actions": [
+    {"name": "/actions/lab/in/left", "type": "skeleton", "skeleton": "/skeleton/hand/left"},
+    {"name": "/actions/lab/in/right", "type": "skeleton", "skeleton": "/skeleton/hand/right"}
+  ],
+  "default_bindings": [
+    {"controller_type":"knuckles","binding_url":"binding_knuckles.json"},
+    {"controller_type":"roy","binding_url":"binding_roy.json"}
+  ],
+  "localization": [
+    {"language_tag":"en_US","/actions/lab":"Pinky Lab","/actions/lab/in/left":"Left skeleton","/actions/lab/in/right":"Right skeleton"}
+  ]
+}

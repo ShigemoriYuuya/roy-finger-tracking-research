@@ -1,0 +1,17 @@
+<!-- PINKY_WIP: checks gui/PinkyAssistShared.cs against tests/pinky_layout.txt. Run: dotnet run -c Release -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>GuiLayoutTests</AssemblyName>
+    <RootNamespace>GuiLayoutTests</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\gui\PinkyAssistShared.cs" Link="PinkyAssistShared.cs" />
+    <None Include="..\pinky_layout.txt" Link="pinky_layout.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

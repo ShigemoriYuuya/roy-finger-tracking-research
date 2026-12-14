@@ -1,0 +1,14 @@
+{
+  "action_sets": [{"name": "/actions/refpose", "usage": "single"}],
+  "actions": [
+    {"name": "/actions/refpose/in/left", "type": "skeleton", "skeleton": "/skeleton/hand/left"},
+    {"name": "/actions/refpose/in/right", "type": "skeleton", "skeleton": "/skeleton/hand/right"}
+  ],
+  "default_bindings": [
+    {"controller_type":"knuckles","binding_url":"binding_refpose_knuckles.json"},
+    {"controller_type":"roy","binding_url":"binding_refpose_roy.json"}
+  ],
+  "localization": [
+    {"language_tag":"en_US","/actions/refpose":"Pinky Reference Pose (read only)","/actions/refpose/in/left":"Left skeleton","/actions/refpose/in/right":"Right skeleton"}
+  ]
+}
