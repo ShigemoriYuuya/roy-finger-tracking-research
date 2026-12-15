@@ -5,7 +5,9 @@
 Can a person with small hands make a fist without squeezing a Steam Frame controller harder? We study ring and little finger tracking on Roy controllers, especially when a comfortable grip leaves a virtual finger partly open.
 
 **Experimental source release · Windows x64 · Alpha 0.2A**
-For everyday use, see [Roy Controller Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother). This separate project aims to inform future integration. No installer or supported binary is offered here.
+For everyday use, see [Roy Controller Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother). No installer or supported binary is offered here.
+
+**Try the hardware preview.** Selected findings are now available in the [Roy Assist preview for Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/releases/tag/preview-1.1.0-1). [Tell us](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/issues/new?title=%5BRoy%20Assist%5D%20) how your ring and little fingers respond during a comfortable grip and release. Reports of no change are welcome.
 
 ## AI disclosure
 

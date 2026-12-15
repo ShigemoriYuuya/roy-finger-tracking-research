@@ -5,7 +5,9 @@
 手が小さく、普段の力で握っても仮想の薬指や小指が開いたままになる。この問題を Steam Frame の Roy コントローラーで調べています。目標は、無理に握り込まずにグーや指さしができて、物を離すときには自然に手が開くことです。
 
 **研究用ソース公開版 · Windows x64 · Alpha 0.2A**
-日常利用向けの [Roy Controller Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother) とは別に開発し、検証できた機能の統合を目指しています。インストーラーや実行ファイルはまだ配布していません。
+日常利用向けの [Roy Controller Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother) とは別に開発し、検証できた機能の統合を目指しています。この研究リポジトリではソースのみを配布しています。
+
+**実機で試したい方へ**　研究の一部を [Finger Smoother の Roy Assist プレビュー版](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/releases/tag/preview-1.1.0-1) に統合しました。普通に握ったときの小指や薬指の反応、開きやすさについて、[感想をお聞かせください](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/issues/new?title=%5BRoy%20Assist%5D%20)。変化がなかったという報告も歓迎です。
 
 ## AI による開発について
 
