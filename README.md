@@ -1,13 +1,30 @@
 # Roy Finger Tracking Research
 
-[日本語](README.ja.md) · [Research notes](reports/README.md) · [Specification](pinky-lab/alpha/SPEC_ALPHA_0_2.md) · [Contribute](CONTRIBUTING.md)
+[日本語](README.ja.md) · [Research notes](reports/README.md) · [Specification](pinky-lab/alpha/SPEC_ALPHA_0_2.md)
+
+## Roy Assist development has ended
+
+December 16, 2026
+
+[Valve’s SteamOS 0.5.12 Beta for Steam Frame notes](https://store.steampowered.com/news/app/4165890/view/687524885344290655) describe a controller firmware update to the adaptive filter for capacitive finger tracking. It makes better use of the available motion range and addresses some cases where a finger would stop just short of opening or closing fully.
+
+Stock tracking already worked well for me. After this update, I was struck by how closely the virtual fingers followed my movements. Results may vary with hand size and grip. In my own setup, I no longer see a need for extra little-finger correction, so I’m ending Roy Assist development and testing.
+
+**I’ll focus on [Roy Controller Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother) and continue improving jitter reduction and usability.** [v1.0.3](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/releases/tag/v1.0.3) remains the current stable release.
+
+Thank you to everyone who took an interest. The code and research notes will remain available for reference.
+
+### Returning to stable
+
+This preview is archived. Please avoid new installations. Disable preview auto-start and quit Roy Assist, VRChat and SteamVR. Follow the [rollback guide](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/blob/preview-1.1.0-1/release/START.md#english) and run .\Switch.ps1 Restore in the original extracted folder **before deleting it**. Restore the previous stable auto-start preference after verification. The local-recovery folder is specific to your installation. Downloading the ZIP again cannot recreate it.
+
+---
+
+## Historical documentation · Contributions and testing are closed
 
 Can a person with small hands make a fist without squeezing a Steam Frame controller harder? We study ring and little finger tracking on Roy controllers, especially when a comfortable grip leaves a virtual finger partly open.
 
 **Experimental source release · Windows x64 · Alpha 0.2A**
-For everyday use, see [Roy Controller Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother). No installer or supported binary is offered here.
-
-**Try the hardware preview.** Selected findings are now available in the [Roy Assist preview for Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/releases/tag/preview-1.1.0-1). [Tell us](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/issues/new?title=%5BRoy%20Assist%5D%20) how your ring and little fingers respond during a comfortable grip and release. Reports of no change are welcome.
 
 ## AI disclosure
 

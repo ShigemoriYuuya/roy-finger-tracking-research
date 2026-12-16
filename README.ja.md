@@ -1,13 +1,36 @@
 # Roy Finger Tracking Research
 
-[English](README.md) · [研究記録と訂正](reports/README.md) · [現行仕様](pinky-lab/alpha/SPEC_ALPHA_0_2.md) · [研究への参加](CONTRIBUTING.md)
+[English](README.md) · [研究記録と訂正](reports/README.md) · [現行仕様](pinky-lab/alpha/SPEC_ALPHA_0_2.md)
+
+## Roy Assist（小指・薬指の補正）の開発を終了します
+
+2026年12月16日
+
+[Valve の SteamOS 0.5.12 Beta for Steam Frame 更新情報](https://store.steampowered.com/news/app/4165890/view/687524885344290655)によると、コントローラーのファームウェアで、静電容量センサーの信号を処理するフィルターが改善されました。指の可動域をより広く使えるようになり、開ききる直前や閉じきる直前で指の姿勢が止まってしまうケースが減りました。
+
+もともと私の環境では純正のトラッキングに大きな不満はありませんでしたが、今回の更新後は、指の動きを驚くほど正確に拾ってくれると感じました。手の大きさや握り方による違いはあると思いますが、私自身は小指の追加補正を続ける必要を感じなくなりました。ここで Roy Assist の開発とテスター募集を終了します。
+
+**今後は [Roy Controller Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother) に絞り、指の細かな揺れを抑える機能や使い勝手を引き続き改善します。** 現行の安定版は [v1.0.3](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/releases/tag/v1.0.3) です。
+
+研究や試作に関心を寄せてくださった皆さん、ありがとうございました。これまでのコードと研究記録は、今後の参考にできるよう残します。
+
+### プレビュー版をお使いの方へ
+
+新規導入はお勧めしません。すでに切り替えた方は、**展開先を削除する前に** [通常版に戻す手順](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/blob/preview-1.1.0-1/release/START.md#通常版に戻す) に従ってください。試験版の自動起動を解除し、Roy Assist・VRChat・SteamVR を終了して、切り替えに使った元のフォルダーで下記を実行します。
+
+~~~powershell
+.\Switch.ps1 Restore
+~~~
+
+復旧の確認後、通常版の自動起動を以前の設定に戻してください。復旧に必要な local-recovery は元の環境専用です。ZIP を再ダウンロードしても再作成されません。
+
+---
+
+## 以下は開発当時の記録です。参加募集は終了しました。
 
 手が小さく、普段の力で握っても仮想の薬指や小指が開いたままになる。この問題を Steam Frame の Roy コントローラーで調べています。目標は、無理に握り込まずにグーや指さしができて、物を離すときには自然に手が開くことです。
 
 **研究用ソース公開版 · Windows x64 · Alpha 0.2A**
-日常利用向けの [Roy Controller Finger Smoother](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother) とは別に開発し、検証できた機能の統合を目指しています。この研究リポジトリではソースのみを配布しています。
-
-**実機で試したい方へ**　研究の一部を [Finger Smoother の Roy Assist プレビュー版](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/releases/tag/preview-1.1.0-1) に統合しました。普通に握ったときの小指や薬指の反応、開きやすさについて、[感想をお聞かせください](https://github.com/ShigemoriYuuya/roy-controller-finger-smoother/issues/new?title=%5BRoy%20Assist%5D%20)。変化がなかったという報告も歓迎です。
 
 ## AI による開発について
 
